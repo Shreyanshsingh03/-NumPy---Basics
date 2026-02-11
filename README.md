@@ -1,2 +1,12 @@
-# -NumPy---Basics
-Learning NumPy fundamentals and applying them to engineering-focused problems.
+# NumPy basics
+
+
+This repository marks my journey of learning numpy from scratch
+
+
+# Topics covered
+ Array creation
+- Indexing and slicing
+- Reshaping
+- Basic operations
+
